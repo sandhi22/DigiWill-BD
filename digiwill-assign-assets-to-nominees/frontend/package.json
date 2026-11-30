@@ -1,0 +1,9 @@
+{
+  "name": "digiwill-assign-assets-to-nominees-tests",
+  "private": true,
+  "type": "module",
+  "description": "Runs the zero-dependency crypto tests for the assignment module.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

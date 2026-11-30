@@ -1,0 +1,8 @@
+/* Checkbox rows used by NomineePicker and AssetPicker (from styles.css). */
+.check {
+  display: flex; align-items: center; gap: 12px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: var(--r-sm); cursor: pointer; background: var(--surface);
+}
+.check:hover { border-color: var(--ink-3); }
+.check input { width: 18px; height: 18px; accent-color: var(--indigo); margin: 0; }
+.check.on { border-color: var(--indigo); background: var(--indigo-soft); }
